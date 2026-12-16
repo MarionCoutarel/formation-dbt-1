@@ -49,7 +49,19 @@ Valider l’installation et comprendre le “pipeline” minimal.
 
 ---
 
-# Exercice 1 — Explorer le projet dbt (DAG, modèles, sélection)
+# Exercice 1 - Création du premier modèle
+
+### À faire
+Dans le dossier `models`, créez un fichier .sql contenant une requête quelconque, puis lancez la commande `docker compose run --rm demo dbt run`.
+
+### ✅ Validation attendue
+- Votre modèle correspond à une table/vue qui est visible dans la base PostgreSQL.
+
+### Questions
+- Dans quel schéma est apparue la table/vue ? A quoi cela correspond-il ?
+- Dans le dossier `target/`, quelle est la différence entre le code présent dans les dossiers `compiled/` et `run/`?
+
+# Exercice 2 — Explorer le projet dbt (DAG, modèles, sélection)
 
 ### Objectif
 Comprendre les commandes dbt de base et la notion de DAG.
@@ -77,18 +89,6 @@ Comprendre les commandes dbt de base et la notion de DAG.
 - Vous voyez comment `--select` navigue dans le DAG (`+` amont/aval)
 
 ---
-
-# Exercice 2 - Création du premier modèle
-
-### À faire
-Dans le dossier `models`, créez un fichier .sql contenant une requête quelconque, puis lancez la commande `docker compose run --rm demo dbt run`.
-
-### ✅ Validation attendue
-- Votre modèle correspond à une table/vue qui est visible dans la base PostgreSQL.
-
-### Questions
-- Dans quel schéma est apparue la table/vue ? A quoi cela correspond-il ?
-- Dans le dossier `target/`, quelle est la différence entre le code présent dans les dossiers `compiled/` et `run/`?
 
 # Exercice 3 - Apparition des sources
 
