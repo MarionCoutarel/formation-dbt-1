@@ -11,7 +11,7 @@ demo_dbt:
       dbname: "{{ env_var('POSTGRES_DB', 'warehouse') }}"
       threads: 4
       # dbt models will be built under this schema by default
-      schema: dbt_arnaud
+      schema: dbt_marion
     prod:
       type: postgres
       # PostgreSQL runs in the `postgres` docker compose service
