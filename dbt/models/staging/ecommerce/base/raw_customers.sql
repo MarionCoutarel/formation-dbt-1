@@ -1,2 +1,2 @@
 select *
-from {{ source ('ecomerce', 'customers') }}
+from {{ source ('ecommerce', 'customers') }}
