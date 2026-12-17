@@ -28,6 +28,13 @@ models:
           +materialized: view
     dwh:
       +schema: dwh
+      +tag: dwh
+      +materialized: view
+      ecommerce:
+        +tag: ecommerce
+        silver :
+          +materialized: table
+
 
 seeds:
   +schema: seed
