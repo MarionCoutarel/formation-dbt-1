@@ -45,3 +45,7 @@ quoting:
   database: false
   schema: false
   identifier: false
+
+
+vars:
+  european_countries: ['FR', 'DE', 'ES', 'IT', 'NL', 'BE', 'CH']
