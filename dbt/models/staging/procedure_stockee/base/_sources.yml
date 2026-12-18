@@ -1,0 +1,6 @@
+sources:
+  - name : hubspot
+    schema: hubspot
+    tables:
+      - name : owners
+        description: données brute concernant les owners
