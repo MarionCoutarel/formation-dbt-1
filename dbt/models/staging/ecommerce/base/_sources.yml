@@ -5,10 +5,17 @@ sources:
     schema: raw
     tables:
       - name: customers
+        description: table clients brute
         columns:
           - name: customer_id
+            description : "{{ doc('customer_id')}}"
             tests:
               - not_null
+              - unique
+          - name: first_name
+            description: "{{ doc('first_name')}}"
+          - name: last_name
+            description: "Nom du client"
       - name: orders
         columns:
           - name: order_id

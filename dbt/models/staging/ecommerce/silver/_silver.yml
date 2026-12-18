@@ -9,3 +9,10 @@ models:
         description: The date at which the order was created
         data_tests:
           - not_null
+
+
+  - name: stg_ecommerce_customers
+    description: table intermédiaire des clients
+    columns:
+      - name : customer_id
+        description: "{{ doc('customer_id')}}"

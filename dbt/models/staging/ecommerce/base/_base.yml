@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: raw_customers
+    description: table brute de clients
+    columns:
+      - name: customer_id
+        description : "{{ doc('customer_id')}}"
+        tests:
+          - not_null
+          - unique
+      - name: first_name
+        description: "{{ doc('first_name')}}"
+      - name: last_name
+        description: "Nom du client"    

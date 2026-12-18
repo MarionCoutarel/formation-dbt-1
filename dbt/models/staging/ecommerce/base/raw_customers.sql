@@ -1,2 +1,8 @@
-select *
+select 
+    customer_id,
+    first_name,
+    last_name,
+    email,
+    country,
+    signup_date
 from {{ source ('ecommerce', 'customers') }}
