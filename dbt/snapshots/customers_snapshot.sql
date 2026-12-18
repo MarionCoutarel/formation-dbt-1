@@ -9,6 +9,6 @@
     )
 }}
 
-select * from {{ source('ecommerce', 'customers') }}
+select  *  from {{ source ('ecommerce', 'customers') }}
 
 {% endsnapshot %}
